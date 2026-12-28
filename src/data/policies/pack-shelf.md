@@ -22,4 +22,4 @@ Records remain on your device until you delete them. You can delete an individua
 
 ## Privacy inquiries
 
-See the [Nuvex Buana Cipta contact page](../../contact/) for the publisher's contact information.
+The temporary address for privacy inquiries is `support@example.com` (placeholder). A monitored privacy contact will be added before submission to Google Play. See the [Nuvex Buana Cipta contact page](../../contact/) for updates.
