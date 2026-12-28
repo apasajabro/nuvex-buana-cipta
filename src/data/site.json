@@ -1,0 +1,24 @@
+{
+  "name": "Nuvex Buana Cipta",
+  "theme": "nuvex",
+  "menu": "Menu",
+  "description": "Android utilities shaped around clear workflows, and publishing support for Android games.",
+  "navigation": [
+    {
+      "label": "Services",
+      "href": "/services/"
+    },
+    {
+      "label": "Company",
+      "href": "/company/"
+    },
+    {
+      "label": "Contact",
+      "href": "/contact/"
+    },
+    {
+      "label": "Privacy Center",
+      "href": "/privacy-center/"
+    }
+  ]
+}
