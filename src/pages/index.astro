@@ -1,8 +1,9 @@
 ---
+import { sitePath } from '../lib/site-path';
 import Site from '../layouts/Site.astro';
 
 ---
 <Site title="Home">
-<section class="hero"><div><h1>Useful software for everyday tasks.</h1><p class="lead">Android utilities shaped around clear workflows, and publishing support for Android games.</p><a class="button" href="/services/">Explore services</a></div><div><h2>Choose a service</h2><div class="catalog"><details name="service" open><summary>Android software development</summary><p>Map everyday workflows into Android utilities with clear input, review and local record handling.</p><a href="/contact/">Ask about development</a></details>
- <details name="service"><summary>Android game publishing</summary><p>Prepare game packages, check first-run instructions and plan store releases and updates.</p><a href="/contact/">Ask about publishing</a></details></div></div></section>
+<section class="hero"><div><h1>Useful software for everyday tasks.</h1><p class="lead">Android utilities shaped around clear workflows, and publishing support for Android games.</p><a class="button" href={sitePath('/services/')}>Explore services</a></div><div><h2>Choose a service</h2><div class="catalog"><details name="service" open><summary>Android software development</summary><p>Map everyday workflows into Android utilities with clear input, review and local record handling.</p><a href={sitePath('/contact/')}>Ask about development</a></details>
+ <details name="service"><summary>Android game publishing</summary><p>Prepare game packages, check first-run instructions and plan store releases and updates.</p><a href={sitePath('/contact/')}>Ask about publishing</a></details></div></div></section>
 </Site>
